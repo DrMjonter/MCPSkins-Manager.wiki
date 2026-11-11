@@ -25,3 +25,16 @@ You should have a folder called `pack_name` inside the `mcpskins` folder
 
 4. Launch the game and create a superflat world for testing (I use Water World preset)
 5. Exit to main menu. You can leave the game running in the background if you're able to.
+
+## Setting Up Your Skin Pack
+1. Rename `mcpskins\pack_name` to a unique identifier for your pack. For this I will use `example` so my path is `mcpskins\example`
+2. Open `mcpskins\pack_name\data` and rename the `pack_name` folder in here to your namespace. This is your packs MCPSkins identifier. I will use `examplepack`
+<img width="349" height="166" alt="image" src="https://github.com/user-attachments/assets/a540c8ce-0a54-4bc7-8b34-0f0c20f3450b" />
+
+3. Open Blockbench and click on `Open MCPSkins Manager` at the top of the home page.
+4. Press `Select Pack` in the top right and point it to your `mcpskins` folder
+<img width="755" height="259" alt="image" src="https://github.com/user-attachments/assets/6fc5be98-2d05-4805-9228-e4c8063dce65" />
+
+Your screen should look like this. Make sure the file paths look correct.
+<img width="1257" height="582" alt="image" src="https://github.com/user-attachments/assets/4836b51d-6255-467f-94fd-f4d46279468b" />
+
