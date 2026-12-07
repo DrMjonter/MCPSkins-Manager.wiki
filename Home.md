@@ -1,9 +1,5 @@
 # MCPSkins Manager Home
 
-Home page stuff
-
-## Why the manager?
-
 Creating skins manually involves setting up folders, writing mountains of json😰, tons of trial & error, and keeping a whole lotta s*** connected as the pack grows.
 
 The manager handles basically everything short of creating the texture, the actual fun part. I tried to make the GUI pretty but I'm no expert designer so it is what it is. The manager is feature-complete (AFAIK), meaning it can support just about everything MCPSkins can support. It also works with pre existing packs, allowing total customization and editing.
