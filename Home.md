@@ -20,7 +20,7 @@ The manager handles basically everything short of creating the texture, the actu
 
 ## Getting started
 
-Download the plugin from [Releases](https://github.com/DrMjonter/MCPSkins-Manager/releases), load it into Blockbench, and follow the [Creating a Skin - Basics](https://github.com/DrMjonter/MCPSkins-Manager/wiki/01.-Creating-a-Skin-%28Basics%29) walkthrough.
+Download the plugin from [Releases](https://github.com/DrMjonter/MCPSkins-Manager/releases), load it into Blockbench, and follow the [Creating a Pack - Basics](https://github.com/DrMjonter/MCPSkins-Manager/wiki/01.-Creating-a-Skin-Pack) walkthrough.
 
 Start with a simple painted skin or recolor. Custom models, animated textures, material maps, and progression settings can be tricky and require experimentation.
 
